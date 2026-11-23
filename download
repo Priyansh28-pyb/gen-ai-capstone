@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+venv/
+.env
+outputs/study_tip_gpt2/
+outputs/*.pt
+outputs/*.bin
+outputs/*.safetensors
